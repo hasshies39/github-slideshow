@@ -11,3 +11,32 @@ I'm the GitHub Learning Lab bot and I'm here to help guide you in your journey t
 I'll meet you over there, can't wait to get started!
 
 This course is using the :sparkles: open source project [reveal.js](https://github.com/hakimel/reveal.js/). In some cases we’ve made changes to the history so it would behave during class, so head to the original project repo to learn more about the cool people behind this project.
+
+## ローカル開発（Windows 専用）
+
+このリポジトリのセットアップ・実行スクリプトは **Windows 専用** です。macOS / Linux 向けの手順や Homebrew 依存はありません。動画アセットや動画再生用の追加セットアップも不要です。
+
+### 前提ソフト
+
+1. [Ruby+Devkit](https://rubyinstaller.org/)（Bundler 含む）
+2. [Node.js](https://nodejs.org/)（reveal.js 用）
+
+### セットアップ
+
+PowerShell でリポジトリ直下から実行します。
+
+```powershell
+.\script\setup.ps1
+```
+
+### ローカルサーバー
+
+```powershell
+.\script\server.ps1
+```
+
+### ビルド確認
+
+```powershell
+.\script\cibuild.ps1
+```
